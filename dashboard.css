@@ -1,0 +1,75 @@
+.block-container {
+    max-width: 1320px;
+    padding: 3.15rem 2.5rem 2rem;
+}
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stVerticalBlockBorderWrapper"] { min-width: 0; }
+[data-testid="stForm"], [data-testid="stLayoutWrapper"] .st-key-results {
+    background: #fff;
+}
+.st-key-results {
+    background: #fff;
+    padding: 1rem;
+    border-radius: .6rem;
+}
+.brand {
+    display: flex;
+    gap: .7rem;
+    align-items: center;
+    font-weight: 800;
+    color: #183a30;
+    font-size: 1.15rem;
+    margin-bottom: 1.1rem;
+}
+.brand-icon {
+    width: 1.95rem;
+    height: 2.1rem;
+    display: grid;
+    place-items: center;
+    clip-path: polygon(50% 0, 95% 17%, 91% 64%, 73% 86%, 50% 100%, 27% 86%, 9% 64%, 5% 17%);
+    background: #17694f;
+    color: white;
+    font-size: 1.1rem;
+}
+.hero {
+    color: white;
+    background: radial-gradient(ellipse at 95% 0%, #245e4c 0%, transparent 59%), #133e33;
+    border-radius: 1rem;
+    padding: clamp(1.4rem, 4vw, 3.1rem);
+    margin-bottom: .45rem;
+}
+.hero h1 {
+    color: #fff;
+    font-size: clamp(2rem, 5.6vw, 3.75rem);
+    letter-spacing: -.055em;
+    margin: 0 0 .65rem;
+    padding: 0;
+    line-height: 1.03;
+}
+.hero p { color: #d8eee5; margin: 0; max-width: 39rem; }
+.score-card {
+    background: #eef5f1;
+    border-radius: .75rem;
+    padding: 1.1rem 1.25rem;
+    color: #24473b;
+}
+.score-card.high { background: #fcece7; color: #8b382a; }
+.score-card.elevated { background: #fff3de; color: #704616; }
+.score-label { font-weight: 700; }
+.score-number { font-size: 2.65rem; font-weight: 800; line-height: 1.25; letter-spacing: -.06em; }
+.score-number small { font-size: 1rem; letter-spacing: 0; font-weight: 600; }
+.score-track {
+    margin: .6rem 0 .15rem;
+    height: .35rem;
+    border-radius: 2rem;
+    background: #233c3126;
+    overflow: hidden;
+}
+.score-fill { height: 100%; background: currentColor; }
+[data-testid="stTextArea"] textarea { line-height: 1.6; }
+[data-testid="stText"] { overflow-wrap: anywhere; }
+@media (max-width: 820px) {
+    .block-container { padding: 2.8rem 1rem 1rem; }
+    .st-key-workspace [data-testid="stHorizontalBlock"] { flex-wrap: wrap; }
+    .st-key-workspace [data-testid="stColumn"] { flex: 1 1 100% !important; min-width: 0; }
+}
